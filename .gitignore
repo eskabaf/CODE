@@ -1,0 +1,29 @@
+﻿# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+*.py[cod]
+*.so
+*.pyc
+*.log
+*.pot
+.DS_Store
+
+# идео и большие файлы
+*.avi
+*.mp4
+*.mov
+*.dll
+*.exe
+ffmpeg*/
+ffmpeg-master-*/
